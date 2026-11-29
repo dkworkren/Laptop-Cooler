@@ -14,16 +14,16 @@ Demo Video: https://youtu.be/hfZPe2p8U8U
 
 
 3D CAD and Wiring Diagram
-<img width="1600" height="1200" alt="HC SKETCH (11)" src="https://github.com/user-attachments/assets/f36e0a34-76a2-4ce6-93e7-f1cdcb83c3bf" />
 <img width="1004" height="489" alt="Laptop Cooler (1)" src="https://github.com/user-attachments/assets/ce4dd238-6f11-42ef-b603-6c0cd2f35a84" />
 <img width="1004" height="489" alt="Laptop Cooler (2)" src="https://github.com/user-attachments/assets/ab4c6c34-ab2d-460f-9538-461ab1b3128f" />
-<img width="1004" height="489" alt="Laptop Cooler (13)" src="https://github.com/user-attachments/assets/6bf19cb7-b82d-45ce-a61b-a3362d303631" />
 <img width="1004" height="489" alt="Laptop Cooler (12)" src="https://github.com/user-attachments/assets/6ccc575e-9b7d-4317-b03e-992d7c385471" />
 <img width="1004" height="489" alt="Laptop Cooler (11)" src="https://github.com/user-attachments/assets/5ee7c118-828b-4e43-b3b5-724fc6fffa35" />
 <img width="1004" height="489" alt="Laptop Cooler (9)" src="https://github.com/user-attachments/assets/1ac3295c-264c-48f0-8120-7788e01b885f" />
-<img width="1004" height="489" alt="Laptop Cooler (8)" src="https://github.com/user-attachments/assets/346fd7dc-9512-42de-affa-4d24fc5396b4" />
 <img width="1004" height="489" alt="Laptop Cooler (7)" src="https://github.com/user-attachments/assets/44c084a7-b332-4005-91d9-ebbcc34ecf83" />
 <img width="1004" height="489" alt="Laptop Cooler (6)" src="https://github.com/user-attachments/assets/91405eaa-b095-483f-a236-fb16f3022aa4" />
+<img width="641" height="299" alt="image" src="https://github.com/user-attachments/assets/db2c6ca3-4f22-4f53-82e6-abc5db7dacd4" />
+<img width="516" height="308" alt="image" src="https://github.com/user-attachments/assets/97739f0a-e43a-4bee-ab36-15b6b0ac9afb" />
+<img width="383" height="190" alt="image" src="https://github.com/user-attachments/assets/c500ad05-58b6-4b7f-8ed9-abb178873d5e" />
 
 
 Documentations and Print Specs
