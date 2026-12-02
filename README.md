@@ -20,11 +20,18 @@ Overall render
 <img width="1004" height="489" alt="Laptop Cooler (7)" src="https://github.com/user-attachments/assets/44c084a7-b332-4005-91d9-ebbcc34ecf83" />
 <img width="1004" height="489" alt="Laptop Cooler (6)" src="https://github.com/user-attachments/assets/91405eaa-b095-483f-a236-fb16f3022aa4" />
 <img width="641" height="299" alt="image" src="https://github.com/user-attachments/assets/db2c6ca3-4f22-4f53-82e6-abc5db7dacd4" />
+<img width="1004" height="489" alt="Laptop Cooler (11)" src="https://github.com/user-attachments/assets/5ee7c118-828b-4e43-b3b5-724fc6fffa35" />
+
 Fan only render (Motors are inside)
 <img width="1004" height="489" alt="Laptop Cooler (2)" src="https://github.com/user-attachments/assets/ab4c6c34-ab2d-460f-9538-461ab1b3128f" />
+
+Render (with laptop)
 <img width="1004" height="489" alt="Laptop Cooler (12)" src="https://github.com/user-attachments/assets/6ccc575e-9b7d-4317-b03e-992d7c385471" />
-<img width="1004" height="489" alt="Laptop Cooler (11)" src="https://github.com/user-attachments/assets/5ee7c118-828b-4e43-b3b5-724fc6fffa35" />
+
+Split to every part
 <img width="516" height="308" alt="image" src="https://github.com/user-attachments/assets/97739f0a-e43a-4bee-ab36-15b6b0ac9afb" />
+
+Wiring Diagram
 <img width="383" height="190" alt="image" src="https://github.com/user-attachments/assets/c500ad05-58b6-4b7f-8ed9-abb178873d5e" />
 
 Building Process
