@@ -14,24 +14,25 @@ Demo Video: https://youtu.be/hfZPe2p8U8U
 
 
 3D CAD and Wiring Diagram
+Overall render
 <img width="1004" height="489" alt="Laptop Cooler (1)" src="https://github.com/user-attachments/assets/ce4dd238-6f11-42ef-b603-6c0cd2f35a84" />
-<img width="1004" height="489" alt="Laptop Cooler (2)" src="https://github.com/user-attachments/assets/ab4c6c34-ab2d-460f-9538-461ab1b3128f" />
-<img width="1004" height="489" alt="Laptop Cooler (12)" src="https://github.com/user-attachments/assets/6ccc575e-9b7d-4317-b03e-992d7c385471" />
-<img width="1004" height="489" alt="Laptop Cooler (11)" src="https://github.com/user-attachments/assets/5ee7c118-828b-4e43-b3b5-724fc6fffa35" />
 <img width="1004" height="489" alt="Laptop Cooler (9)" src="https://github.com/user-attachments/assets/1ac3295c-264c-48f0-8120-7788e01b885f" />
 <img width="1004" height="489" alt="Laptop Cooler (7)" src="https://github.com/user-attachments/assets/44c084a7-b332-4005-91d9-ebbcc34ecf83" />
 <img width="1004" height="489" alt="Laptop Cooler (6)" src="https://github.com/user-attachments/assets/91405eaa-b095-483f-a236-fb16f3022aa4" />
 <img width="641" height="299" alt="image" src="https://github.com/user-attachments/assets/db2c6ca3-4f22-4f53-82e6-abc5db7dacd4" />
+Fan only render (Motors are inside)
+<img width="1004" height="489" alt="Laptop Cooler (2)" src="https://github.com/user-attachments/assets/ab4c6c34-ab2d-460f-9538-461ab1b3128f" />
+<img width="1004" height="489" alt="Laptop Cooler (12)" src="https://github.com/user-attachments/assets/6ccc575e-9b7d-4317-b03e-992d7c385471" />
+<img width="1004" height="489" alt="Laptop Cooler (11)" src="https://github.com/user-attachments/assets/5ee7c118-828b-4e43-b3b5-724fc6fffa35" />
 <img width="516" height="308" alt="image" src="https://github.com/user-attachments/assets/97739f0a-e43a-4bee-ab36-15b6b0ac9afb" />
 <img width="383" height="190" alt="image" src="https://github.com/user-attachments/assets/c500ad05-58b6-4b7f-8ed9-abb178873d5e" />
 
-
-Documentations and Print Specs
+Building Process
 <img width="1600" height="1200" alt="WhatsApp Image 2026-11-09 at 22 48 22 (1)" src="https://github.com/user-attachments/assets/477d63ed-d287-4189-949d-510777d6b4eb" />
-<img width="921" height="1600" alt="WhatsApp Image 2026-11-09 at 22 57 15 (2)" src="https://github.com/user-attachments/assets/f1715fce-c5f4-4b8c-8067-bbb4fae5f5f8" />
 <img width="1600" height="1200" alt="WhatsApp Image 2026-11-09 at 22 50 10 (5)" src="https://github.com/user-attachments/assets/845a1579-58f2-455d-99d7-bb3440e2bf75" />
 <img width="1600" height="1200" alt="WhatsApp Image 2026-11-09 at 22 50 10 (4)" src="https://github.com/user-attachments/assets/c5137cf1-f308-4540-a3a9-5ec3da29a33f" />
 
+3D Slicer
 <img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/6e9db7cb-07ea-4ed9-b078-a380955a077e" />
 <img width="959" height="502" alt="image" src="https://github.com/user-attachments/assets/305f0b8f-1d29-4137-ba22-ad4f903efc70" />
 <img width="959" height="506" alt="image" src="https://github.com/user-attachments/assets/bcd6f13f-11b1-42ea-b3d5-c4146c39f210" />
